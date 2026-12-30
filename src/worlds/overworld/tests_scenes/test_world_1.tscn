@@ -5,12 +5,12 @@
 
 [node name="TestWorld1" type="Node2D" unique_id=1274310156]
 
-[node name="entities" type="Node2D" parent="." unique_id=1390649687]
-y_sort_enabled = true
-
-[node name="Player" parent="entities" unique_id=104891573 instance=ExtResource("1_yjfny")]
-
 [node name="ground" type="TileMapLayer" parent="." unique_id=761188419]
 tile_set = ExtResource("2_632qb")
 
 [node name="decor" type="TileMapLayer" parent="." unique_id=365369992]
+
+[node name="entities" type="Node2D" parent="." unique_id=1390649687]
+y_sort_enabled = true
+
+[node name="Player" parent="entities" unique_id=104891573 instance=ExtResource("1_yjfny")]

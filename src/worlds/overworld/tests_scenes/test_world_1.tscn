@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://e3j2rsl6hv5t"]
 
 [ext_resource type="PackedScene" uid="uid://esn1gktxbd3m" path="res://src/features/player_map/player.tscn" id="1_yjfny"]
+[ext_resource type="TileSet" uid="uid://c3hd84cmrgxdy" path="res://src/worlds/tiles_set/test_tile_set.tres" id="2_632qb"]
 
 [node name="TestWorld1" type="Node2D" unique_id=1274310156]
 
@@ -10,5 +11,6 @@ y_sort_enabled = true
 [node name="Player" parent="entities" unique_id=104891573 instance=ExtResource("1_yjfny")]
 
 [node name="ground" type="TileMapLayer" parent="." unique_id=761188419]
+tile_set = ExtResource("2_632qb")
 
 [node name="decor" type="TileMapLayer" parent="." unique_id=365369992]

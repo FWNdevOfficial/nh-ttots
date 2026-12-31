@@ -1,16 +1,18 @@
 extends Control
 
+#{Signals}----------------------------------------------------------------------
+signal menu_subothers_back_requested
 
-# Called when the node enters the scene tree for the first time.
+#{_ready}-----------------------------------------------------------------------
 func _ready() -> void:
 	pass # Replace with function body.
 
 
 
-
+#{buttons connectors}-----------------------------------------------------------
 
 func _on_btn_back_to_game_pressed() -> void:
-	pass # Replace with function body.
+	menu_subothers_back_requested.emit()
 
 
 func _on_btn_options_pressed() -> void:

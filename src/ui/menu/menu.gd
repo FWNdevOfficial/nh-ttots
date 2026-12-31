@@ -6,7 +6,7 @@ extends CanvasLayer
 @onready var menu_main := %menu_main
 var is_cinematic : bool = false
 var can_open_menu : bool = true
-
+var is_menu_opened : bool = false
 #{Signals}----------------------------------------------------------------------
 
 
@@ -21,10 +21,11 @@ func _ready() -> void:
 
 #{_process}---------------------------------------------------------------------
 func _process(delta: float) -> void:
-	if !is_cinematic and can_open_menu:
+	if !is_cinematic and can_open_menu and is_menu_opened:
 		if Input.is_action_pressed("pause"):
 			show()
 			menu_main.show()
+			is_menu_opened = true
 			print("menu opened")
 	else:
 		print("menu cannot open")
@@ -32,6 +33,9 @@ func _process(delta: float) -> void:
 #{buttons connectors}-----------------------------------------------------------
 func _on_btn_continue_pressed() -> void:
 	hide()
+	menu_main.hide()
+	menu_subothers.hide()
+	is_menu_opened = false
 
 
 func _on_btn_party_pressed() -> void:

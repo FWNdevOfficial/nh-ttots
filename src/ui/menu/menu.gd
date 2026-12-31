@@ -24,15 +24,11 @@ func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):
 		if is_cinematic or !can_open_menu:
 			return
-			print("menu cannot open")
-				
-		
 		if !is_menu_opened:
 			show()
 			menu_main.show()
 			is_menu_opened = true
-			print("menu opened")
-		
+
 
 #{buttons connectors}-----------------------------------------------------------
 func _on_btn_continue_pressed() -> void:

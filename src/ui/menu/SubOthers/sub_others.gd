@@ -1,4 +1,4 @@
-extends Control
+extends CanvasLayer
 
 #{Signals}----------------------------------------------------------------------
 signal menu_subothers_back_requested

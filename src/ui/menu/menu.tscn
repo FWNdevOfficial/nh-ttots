@@ -3,20 +3,11 @@
 [ext_resource type="Script" uid="uid://dbgt3q1taj5k5" path="res://src/ui/menu/menu.gd" id="1_30et5"]
 [ext_resource type="PackedScene" uid="uid://bu3cpeifypi4e" path="res://src/ui/menu/SubOthers/sub_others.tscn" id="2_brfkb"]
 
-[node name="Menu" type="Control" unique_id=269023738]
-layout_mode = 3
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-grow_horizontal = 2
-grow_vertical = 2
+[node name="Menu" type="CanvasLayer" unique_id=238167082]
 script = ExtResource("1_30et5")
 
 [node name="menu_main" type="MarginContainer" parent="." unique_id=1822284634]
 unique_name_in_owner = true
-layout_mode = 1
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -63,7 +54,6 @@ text = "ui_menu_btn_others"
 [node name="SubOthers" parent="." unique_id=58379057 instance=ExtResource("2_brfkb")]
 unique_name_in_owner = true
 visible = false
-layout_mode = 1
 
 [connection signal="pressed" from="menu_main/VBoxContainer/btnContinue" to="." method="_on_btn_continue_pressed"]
 [connection signal="pressed" from="menu_main/VBoxContainer/btnParty" to="." method="_on_btn_party_pressed"]

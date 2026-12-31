@@ -27,14 +27,14 @@ grow_vertical = 2
 [node name="btnBackToGame" type="Button" parent="VBoxContainer" unique_id=1559884636]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "BACK TO GAME"
+text = "ui_menu_btn_back_to_game"
 
 [node name="btnOptions" type="Button" parent="VBoxContainer" unique_id=1026793628]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "OPTIONS"
+text = "ui_menu_btn_options"
 
 [node name="btnExit" type="Button" parent="VBoxContainer" unique_id=1141817585]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "TITTLE SCREEN"
+text = "ui_menu_btn_title_screen"

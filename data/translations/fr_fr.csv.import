@@ -2,14 +2,14 @@
 
 importer="csv_translation"
 type="Translation"
-uid="uid://b6kplmgv3ceqi"
+uid="uid://bynxjfgck2ua2"
 
 [deps]
 
-files=["res://data/translations/fr_fr.value.translation"]
+files=["res://data/translations/fr_fr.fr.translation"]
 
 source_file="res://data/translations/fr_fr.csv"
-dest_files=["res://data/translations/fr_fr.value.translation"]
+dest_files=["res://data/translations/fr_fr.fr.translation"]
 
 [params]
 

@@ -12,3 +12,5 @@ offset_right = 20.0
 offset_bottom = 20.0
 
 [node name="detect" type="Area2D" parent="." unique_id=1971994440]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="detect"]

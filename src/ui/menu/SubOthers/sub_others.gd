@@ -9,3 +9,15 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _on_btn_back_to_game_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_options_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_exit_pressed() -> void:
+	pass # Replace with function body.

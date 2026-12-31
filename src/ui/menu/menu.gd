@@ -1,11 +1,34 @@
 extends Control
-
-
+@onready var menu_subothers := %SubOthers
+@onready var menu_main := %menu_main
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	hide()
+	menu_main.hide()
+	menu_subothers.hide()
+
+
+
+func _on_btn_continue_pressed() -> void:
 	pass # Replace with function body.
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _on_btn_party_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_inventory_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_equipement_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_relations_pressed() -> void:
+	pass # Replace with function body.
+
+
+func _on_btn_others_pressed() -> void:
+	menu_main.hide()
+	menu_subothers.show()

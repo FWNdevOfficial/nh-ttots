@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bu3cpeifypi4e"]
 
+[ext_resource type="Script" uid="uid://ducclqnkgxces" path="res://src/ui/menu/SubOthers/sub_others.gd" id="1_t2vio"]
+
 [node name="SubOthers" type="Control" unique_id=58379057]
 layout_mode = 3
 anchors_preset = 8
@@ -9,6 +11,7 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_t2vio")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=812244635]
 layout_mode = 1
@@ -38,3 +41,7 @@ text = "ui_menu_btn_options"
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
 text = "ui_menu_btn_title_screen"
+
+[connection signal="pressed" from="VBoxContainer/btnBackToGame" to="." method="_on_btn_back_to_game_pressed"]
+[connection signal="pressed" from="VBoxContainer/btnOptions" to="." method="_on_btn_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/btnExit" to="." method="_on_btn_exit_pressed"]

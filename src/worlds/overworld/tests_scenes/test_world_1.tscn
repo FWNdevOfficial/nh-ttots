@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://b8ge6vl84qyyp" path="res://src/features/objects/text_holders/text_holder.tscn" id="3_t6yof"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sbmgk"]
+radius = 319.58
+height = 639.16
 
 [node name="TestWorld1" type="Node2D" unique_id=1274310156]
 
@@ -20,5 +22,6 @@ y_sort_enabled = true
 [node name="Player" parent="entities" unique_id=104891573 instance=ExtResource("1_yjfny")]
 
 [node name="TextHolder" parent="." unique_id=990680185 instance=ExtResource("3_t6yof")]
-position = Vector2(-271, -4)
+position = Vector2(-354, -76)
+id = "test_sign_1"
 collision_shape = SubResource("CapsuleShape2D_sbmgk")

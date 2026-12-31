@@ -1,7 +1,7 @@
 extends Node2D
 
 @export_category("text holder")
-@export var texture: Texture2D
+@export var texture_optional: Texture2D
 @export var id: String
 
 @export_category("Collision")

@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://b0msqeepnliwp"]
 
+[ext_resource type="Script" uid="uid://tco4o5d7drpn" path="res://ressources/textures/features/camera/camera.gd" id="1_p3b8y"]
+
 [node name="Camera" type="Camera2D" unique_id=459381701]
+script = ExtResource("1_p3b8y")

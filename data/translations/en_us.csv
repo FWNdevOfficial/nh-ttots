@@ -4,6 +4,9 @@ key,en_us
 ui_menu_btn_continue,Continue
 ui_menu_btn_party,Party
 ui_menu_btn_inventory,Inventory
-ui_menu_btn_equipement,Equipement
+ui_menu_btn_equipement,Equipment
 ui_menu_btn_relations,Relationships
 ui_menu_btn_others,Others
+ui_menu_btn_back_to_game,Back to game
+ui_menu_btn_options,Options
+ui_menu_btn_title_screen,Title screen

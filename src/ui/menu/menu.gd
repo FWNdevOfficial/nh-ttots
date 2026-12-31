@@ -21,7 +21,7 @@ func _ready() -> void:
 
 #{_process}---------------------------------------------------------------------
 func _process(delta: float) -> void:
-	if !is_cinematic and can_open_menu and is_menu_opened:
+	if !is_cinematic and can_open_menu and !is_menu_opened:
 		if Input.is_action_pressed("pause"):
 			show()
 			menu_main.show()

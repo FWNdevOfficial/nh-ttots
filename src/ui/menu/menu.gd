@@ -20,15 +20,15 @@ func _ready() -> void:
 	menu_subothers.menu_subothers_back_requested.connect(_on_sub_others_back_request)
 
 #{_process}---------------------------------------------------------------------
-func _process(delta: float) -> void:
-	if !is_cinematic and can_open_menu and !is_menu_opened:
-		if Input.is_action_pressed("pause"):
+func _input(event: InputEvent) -> void:
+	if event.is_action_pressed("pause"):
+		if is_cinematic or !can_open_menu:
+			return
+
+		if !is_menu_opened:
 			show()
 			menu_main.show()
 			is_menu_opened = true
-			print("menu opened")
-	else:
-		print("menu cannot open")
 
 #{buttons connectors}-----------------------------------------------------------
 func _on_btn_continue_pressed() -> void:

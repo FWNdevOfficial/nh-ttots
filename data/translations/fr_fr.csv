@@ -1,0 +1,9 @@
+key,value
+
+
+ui_menu_btn_continue,Continuer
+ui_menu_btn_party,Groupe
+ui_menu_btn_inventory,Inventaire
+ui_menu_btn_equipement,Équipement
+ui_menu_btn_relations,Relations
+ui_menu_btn_others,Autres

@@ -6,11 +6,13 @@ func _ready() -> void:
 	hide()
 	menu_main.hide()
 	menu_subothers.hide()
-
+func _process(delta: float) -> void:
+	if Input.is_action_pressed("pause"):
+		show()
 
 
 func _on_btn_continue_pressed() -> void:
-	pass # Replace with function body.
+	hide()
 
 
 func _on_btn_party_pressed() -> void:

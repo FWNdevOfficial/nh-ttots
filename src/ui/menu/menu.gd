@@ -12,6 +12,7 @@ var is_menu_opened : bool = false
 
 #{_ready}-----------------------------------------------------------------------
 func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
 	print(is_cinematic)
 	print(can_open_menu)
 	hide()
@@ -28,6 +29,7 @@ func _input(event: InputEvent) -> void:
 			show()
 			menu_main.show()
 			is_menu_opened = true
+			get_tree().paused = true
 
 
 #{buttons connectors}-----------------------------------------------------------
@@ -36,6 +38,7 @@ func _on_btn_continue_pressed() -> void:
 	menu_main.hide()
 	menu_subothers.hide()
 	is_menu_opened = false
+	get_tree().paused = false
 
 
 func _on_btn_party_pressed() -> void:

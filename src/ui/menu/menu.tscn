@@ -25,29 +25,29 @@ layout_mode = 2
 [node name="btnContinue" type="Button" parent="MarginContainer/VBoxContainer" unique_id=987356096]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Continue"
+text = "ui_menu_btn_continue"
 
 [node name="btnParty" type="Button" parent="MarginContainer/VBoxContainer" unique_id=882660891]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Party"
+text = "ui_menu_btn_party"
 
 [node name="btnInventory" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1975937430]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Inventory"
+text = "ui_menu_btn_inventory"
 
 [node name="btnEquipement" type="Button" parent="MarginContainer/VBoxContainer" unique_id=221821307]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Equipement"
+text = "ui_menu_btn_equipement"
 
 [node name="btnRelations" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1123193433]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Relationships"
+text = "ui_menu_btn_relations"
 
 [node name="btnOthers" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1669720333]
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-text = "Others"
+ theme_override_font_sizes/font_size = 32
+text = "ui_menu_btn_others"

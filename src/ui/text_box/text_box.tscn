@@ -4,23 +4,13 @@
 
 [node name="TextBox" type="CanvasLayer" unique_id=440337522]
 
-[node name="Container" type="Container" parent="." unique_id=1130727890]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1787216874]
+offset_left = 940.0
+offset_top = 520.0
+offset_right = 980.0
+offset_bottom = 560.0
 
-[node name="MarginContainer" type="MarginContainer" parent="Container" unique_id=1787216874]
-layout_mode = 2
-
-[node name="NinePatchRect" type="NinePatchRect" parent="Container/MarginContainer" unique_id=1500539223]
+[node name="NinePatchRect" type="NinePatchRect" parent="MarginContainer" unique_id=1500539223]
 layout_mode = 2
 texture = ExtResource("1_i0rfm")
 patch_margin_left = 20

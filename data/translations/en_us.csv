@@ -11,6 +11,8 @@ ui_menu_btn_back_to_game,Back to game
 ui_menu_btn_options,Options
 ui_menu_btn_title_screen,Title screen
 
+text_box_next,Next
+text_box_close,Close
 
 
 test_text_1_1,text 1

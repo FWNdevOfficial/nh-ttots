@@ -10,3 +10,7 @@ ui_menu_btn_others,Autres
 ui_menu_btn_back_to_game,Retour au jeu
 ui_menu_btn_options,Options
 ui_menu_btn_title_screen,Écran titre
+
+test_text_1_1,texte 1
+test_text_2_1,texte 2 page 1
+test_text_2_2,texte 2 page 2

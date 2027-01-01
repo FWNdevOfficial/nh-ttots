@@ -23,9 +23,9 @@ layout_mode = 2
 [node name="NinePatchRect" type="NinePatchRect" parent="Container/MarginContainer" unique_id=1500539223]
 layout_mode = 2
 texture = ExtResource("1_i0rfm")
-patch_margin_left = 20.0
-patch_margin_top = 20.0
-patch_margin_right = 20.0
-patch_margin_bottom = 20.0
+patch_margin_left = 20
+patch_margin_top = 20
+patch_margin_right = 20
+patch_margin_bottom = 20
 axis_stretch_horizontal = 1
 axis_stretch_vertical = 1

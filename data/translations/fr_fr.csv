@@ -13,6 +13,7 @@ ui_menu_btn_title_screen,Écran titre
 
 text_box_next,Suivant
 text_box_close,Fermer
+text_box_press_key,Appuyer sur
 
 test_text_1_1,texte 1
 test_text_2_1,texte 2 page 1

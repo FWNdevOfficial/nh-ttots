@@ -3,13 +3,17 @@ extends CanvasLayer
 
 #{Declartions}------------------------------------------------------------------
 @onready var label: RichTextLabel = %RichTextLabel
-@onready var next_label: Label = %Label
+@onready var next_label: Label = %LabelAction
+@onready var key_name_input = InputMap.action_get_events("interact")
+var key_name : String
 var _pages: PackedStringArray = []
 var _page_index: int = 0
 var _menu_was_allowed: bool = true
 
 #{_ready}-----------------------------------------------------------------------
 func _ready() -> void:
+	if key_name_input.size() > 0:
+		key_name = key_name_input[0].as_text()
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	hide()
 
@@ -59,9 +63,9 @@ func _next_page() -> void:
 
 func _update_next_label() -> void:
 	if _page_index < _pages.size() - 1:
-		next_label.text = tr("text_box_next")
+		next_label.text = tr("text_box_next") + " (" + tr("text_box_press_key") + " " + key_name + ")"
 	else:
-		next_label.text = tr("text_box_close")
+		next_label.text = tr("text_box_close") + " (" + tr("text_box_press_key") + " " + key_name + ")"
 
 
 func _close() -> void:

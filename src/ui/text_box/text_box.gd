@@ -4,16 +4,12 @@ extends CanvasLayer
 #{Declartions}------------------------------------------------------------------
 @onready var label: RichTextLabel = %RichTextLabel
 @onready var next_label: Label = %LabelAction
-@onready var key_name_input = InputMap.action_get_events("interact")
-var key_name : String
 var _pages: PackedStringArray = []
 var _page_index: int = 0
 var _menu_was_allowed: bool = true
 
 #{_ready}-----------------------------------------------------------------------
 func _ready() -> void:
-	if key_name_input.size() > 0:
-		key_name = key_name_input[0].as_text()
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	hide()
 
@@ -21,7 +17,6 @@ func _ready() -> void:
 func show_text(id: String) -> void:
 	if visible:
 		return
-	print("556")
 	_pages.clear()
 	var number := 1
 	while true:
@@ -43,7 +38,6 @@ func show_text(id: String) -> void:
 	Menu.can_open_menu = false
 	get_tree().paused = true
 	show()
-	print("557")
 
 #{_input}-----------------------------------------------------------------------
 func _input(event: InputEvent) -> void:
@@ -62,12 +56,28 @@ func _next_page() -> void:
 
 
 func _update_next_label() -> void:
+	var key_name := _get_key_name("interact")
 	if _page_index < _pages.size() - 1:
 		next_label.text = tr("text_box_next") + " (" + tr("text_box_press_key") + " " + key_name + ")"
 	else:
 		next_label.text = tr("text_box_close") + " (" + tr("text_box_press_key") + " " + key_name + ")"
 
 
+#{key name}---------------------------------------------------------------------
+# Relu à chaque appel pour suivre le remappage des touches.
+func _get_key_name(action: StringName) -> String:
+	for event in InputMap.action_get_events(action):
+		var key_event := event as InputEventKey
+		if key_event == null:
+			continue
+		var code := key_event.keycode
+		if key_event.physical_keycode != KEY_NONE:
+			code = DisplayServer.keyboard_get_keycode_from_physical(key_event.physical_keycode)
+		return OS.get_keycode_string(code)
+	return "?"
+
+
+#{close}------------------------------------------------------------------------
 func _close() -> void:
 	hide()
 	Menu.can_open_menu = _menu_was_allowed

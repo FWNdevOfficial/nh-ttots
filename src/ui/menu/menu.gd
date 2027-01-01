@@ -20,7 +20,7 @@ func _ready() -> void:
 	menu_subothers.hide()
 	menu_subothers.menu_subothers_back_requested.connect(_on_sub_others_back_request)
 
-#{_process}---------------------------------------------------------------------
+#{_input}---------------------------------------------------------------------
 func _input(event: InputEvent) -> void:
 	if event.is_action_pressed("pause"):
 		if is_cinematic or !can_open_menu:

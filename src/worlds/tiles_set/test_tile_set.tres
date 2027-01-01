@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://do7rcxa0vcjir" path="res://ressources/textures/worlds/tiles/test_tiles/test_tile_1.png" id="1_a6fhw"]
 [ext_resource type="Texture2D" uid="uid://cp1mr864mfc12" path="res://ressources/textures/worlds/tiles/test_tiles/test_tile_blocked_1.png" id="1_h7naj"]
+[ext_resource type="Texture2D" uid="uid://ck3bp8ovdyfom" path="res://ressources/textures/worlds/tiles/test_tiles/test_wall_sign.png" id="3_wuw7p"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wuw7p"]
 texture = ExtResource("1_h7naj")
@@ -14,8 +15,15 @@ texture = ExtResource("1_a6fhw")
 texture_region_size = Vector2i(128, 128)
 0:0/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cf0tm"]
+texture = ExtResource("3_wuw7p")
+texture_region_size = Vector2i(128, 128)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-64, -64, 64, -64, 64, 64, -64, 64)
+
 [resource]
 tile_size = Vector2i(128, 128)
 physics_layer_0/collision_layer = 1
 sources/1 = SubResource("TileSetAtlasSource_a6fhw")
 sources/0 = SubResource("TileSetAtlasSource_wuw7p")
+sources/2 = SubResource("TileSetAtlasSource_cf0tm")

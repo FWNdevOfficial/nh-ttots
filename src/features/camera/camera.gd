@@ -1,18 +1,17 @@
 extends Camera2D
 
-## Netteté du suivi : plus la valeur est grande, plus le décalage est petit.
+#{Declartions}------------------------------------------------------------------
 @export var follow_sharpness: float = 10.0
 
 var _player: Node2D
 var _following: bool = true
 var _tween: Tween
 
-
+#{_ready}-----------------------------------------------------------------------
 func _ready() -> void:
-	# S'exécute après le joueur, pour lire sa position à jour.
 	process_physics_priority = 1
 
-
+#{_physics}---------------------------------------------------------------------
 func _physics_process(delta: float) -> void:
 	var previous := _player
 	if not _find_player() or not _following:
@@ -27,13 +26,13 @@ func _physics_process(delta: float) -> void:
 	global_position = global_position.lerp(_player.global_position, weight)
 
 
-## Glisse vers une position et y reste.
+#{slide_to}---------------------------------------------------------------------
 func slide_to(target: Vector2, duration: float = 1.0) -> void:
 	_following = false
 	_new_tween().tween_property(self, "global_position", target, duration)
 
 
-## Glisse jusqu'au joueur, puis reprend le suivi.
+#{return to player}-------------------------------------------------------------
 func return_to_player(duration: float = 1.0) -> void:
 	if not _find_player():
 		_stop_tween()
@@ -42,7 +41,7 @@ func return_to_player(duration: float = 1.0) -> void:
 
 	_following = false
 	var start := global_position
-	# La cible est relue à chaque frame, au cas où le joueur bouge.
+	
 	var step := func(weight: float) -> void:
 		if _find_player():
 			global_position = start.lerp(_player.global_position, weight)
@@ -52,7 +51,7 @@ func return_to_player(duration: float = 1.0) -> void:
 	tween.tween_callback(func() -> void: _following = true)
 
 
-## Se replace instantanément sur le joueur et reprend le suivi.
+#{snap to player}---------------------------------------------------------------
 func snap_to_player() -> void:
 	_stop_tween()
 	_following = true

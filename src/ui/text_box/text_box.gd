@@ -3,6 +3,7 @@ extends CanvasLayer
 
 #{Declartions}------------------------------------------------------------------
 @onready var label: RichTextLabel = %RichTextLabel
+@onready var next_label: Label = %Label
 var _pages: PackedStringArray = []
 var _page_index: int = 0
 var _menu_was_allowed: bool = true

@@ -38,7 +38,15 @@ anchor_bottom = 1.0
 offset_left = 32.0
 offset_top = 24.0
 offset_right = -32.0
-offset_bottom = -24.0
+offset_bottom = -67.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/normal_font_size = 32
+
+[node name="Label" type="Label" parent="MarginContainer/NinePatchRect" unique_id=547926064]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 1184.0
+offset_top = 194.0
+offset_right = 1372.0
+offset_bottom = 234.0

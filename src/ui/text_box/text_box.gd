@@ -64,7 +64,6 @@ func _update_next_label() -> void:
 
 
 #{key name}---------------------------------------------------------------------
-# Relu à chaque appel pour suivre le remappage des touches.
 func _get_key_name(action: StringName) -> String:
 	for event in InputMap.action_get_events(action):
 		var key_event := event as InputEventKey

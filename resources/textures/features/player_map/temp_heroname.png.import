@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqu8lqwdwvys1"
-path="res://.godot/imported/text_box_all.png-4923234f41903370797526880fa4b65b.ctex"
+uid="uid://mmdnygok74oo"
+path="res://.godot/imported/temp_heroname.png-9838759f58f65cd1a592d2fd27b04f42.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ressources/textures/ui/text_box/text_box_all.png"
-dest_files=["res://.godot/imported/text_box_all.png-4923234f41903370797526880fa4b65b.ctex"]
+source_file="res://resources/textures/features/player_map/temp_heroname.png"
+dest_files=["res://.godot/imported/temp_heroname.png-9838759f58f65cd1a592d2fd27b04f42.ctex"]
 
 [params]
 

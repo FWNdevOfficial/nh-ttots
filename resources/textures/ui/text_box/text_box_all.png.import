@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cp1mr864mfc12"
-path="res://.godot/imported/test_tile_blocked_1.png-960f71bfeb0447e114cf070d3fa1f353.ctex"
+uid="uid://dqu8lqwdwvys1"
+path="res://.godot/imported/text_box_all.png-36200ad66eba70c9b84934fea3496550.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ressources/textures/worlds/tiles/test_tiles/test_tile_blocked_1.png"
-dest_files=["res://.godot/imported/test_tile_blocked_1.png-960f71bfeb0447e114cf070d3fa1f353.ctex"]
+source_file="res://resources/textures/ui/text_box/text_box_all.png"
+dest_files=["res://.godot/imported/text_box_all.png-36200ad66eba70c9b84934fea3496550.ctex"]
 
 [params]
 

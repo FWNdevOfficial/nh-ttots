@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://esn1gktxbd3m"]
 
 [ext_resource type="Script" uid="uid://dt75mr4p67yg7" path="res://src/features/player_map/player.gd" id="1_plyr"]
-[ext_resource type="Texture2D" uid="uid://mmdnygok74oo" path="res://ressources/textures/features/player_map/temp_heroname.png" id="2_qv1kd"]
+[ext_resource type="Texture2D" uid="uid://mmdnygok74oo" path="res://resources/textures/features/player_map/temp_heroname.png" id="2_qv1kd"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_awx3j"]
 size = Vector2(42, 52)

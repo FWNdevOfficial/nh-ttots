@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://mmdnygok74oo"
-path="res://.godot/imported/temp_heroname.png-8e113ab40e339f02dd8d4304590f0f7b.ctex"
+uid="uid://do7rcxa0vcjir"
+path="res://.godot/imported/test_tile_1.png-2d2c44275b1bc1f1373ea9c49e8f255b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ressources/textures/features/player_map/temp_heroname.png"
-dest_files=["res://.godot/imported/temp_heroname.png-8e113ab40e339f02dd8d4304590f0f7b.ctex"]
+source_file="res://resources/textures/worlds/tiles/test_tiles/test_tile_1.png"
+dest_files=["res://.godot/imported/test_tile_1.png-2d2c44275b1bc1f1373ea9c49e8f255b.ctex"]
 
 [params]
 

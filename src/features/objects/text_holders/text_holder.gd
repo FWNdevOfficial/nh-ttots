@@ -29,9 +29,10 @@ func _update_collision() -> void:
 		collision.shape = collision_shape
 #{Input}------------------------------------------------------------------------
 func _input(event: InputEvent) -> void:
-	if player_can_interact:
-		if Input.is_action_just_pressed("interact"):
-			print("read")
+	if player_can_interact and event.is_action_pressed("interact"):
+		# Évite que le même appui fasse aussi tourner la page.
+		get_viewport().set_input_as_handled()
+		TextBox.show_text(id)
 
 #{detections}-------------------------------------------------------------------
 func _on_body_entered(body: Node2D) -> void:

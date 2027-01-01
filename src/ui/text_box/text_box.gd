@@ -34,11 +34,13 @@ func show_text(id: String) -> void:
 
 	_page_index = 0
 	label.text = _pages[_page_index]
+	_update_next_label()
 	_menu_was_allowed = Menu.can_open_menu
 	Menu.can_open_menu = false
 	get_tree().paused = true
 	show()
 	print("557")
+
 #{_input}-----------------------------------------------------------------------
 func _input(event: InputEvent) -> void:
 	if visible and event.is_action_pressed("interact"):
@@ -50,8 +52,16 @@ func _next_page() -> void:
 	_page_index += 1
 	if _page_index < _pages.size():
 		label.text = _pages[_page_index]
+		_update_next_label()
 	else:
 		_close()
+
+
+func _update_next_label() -> void:
+	if _page_index < _pages.size() - 1:
+		next_label.text = tr("text_box_next")
+	else:
+		next_label.text = tr("text_box_close")
 
 
 func _close() -> void:

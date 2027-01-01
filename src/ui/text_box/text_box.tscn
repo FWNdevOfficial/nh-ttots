@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dshvf6yjg5d7p"]
 
-[ext_resource type="Script" uid="uid://c4x2cewmim2nc" path="res://src/ui/text_box/text_box.gd" id="2_txtbx"]
 [ext_resource type="Texture2D" uid="uid://dqu8lqwdwvys1" path="res://ressources/textures/ui/text_box/text_box_all.png" id="1_i0rfm"]
+[ext_resource type="Script" uid="uid://c4x2cewmim2nc" path="res://src/ui/text_box/text_box.gd" id="2_txtbx"]
 
 [node name="TextBox" type="CanvasLayer" unique_id=440337522]
 process_mode = 3

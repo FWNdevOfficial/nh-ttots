@@ -16,8 +16,7 @@ func _ready() -> void:
 func show_text(id: String) -> void:
 	if visible:
 		return
-
-	# Lit les pages id_1, id_2, ... jusqu'à la première clé absente.
+	print("556")
 	_pages.clear()
 	var number := 1
 	while true:
@@ -38,7 +37,7 @@ func show_text(id: String) -> void:
 	Menu.can_open_menu = false
 	get_tree().paused = true
 	show()
-
+	print("557")
 #{_input}-----------------------------------------------------------------------
 func _input(event: InputEvent) -> void:
 	if visible and event.is_action_pressed("interact"):

@@ -16,5 +16,3 @@ unique_name_in_owner = true
 scale = Vector2(1.3675654, 1.0094244)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="detect" unique_id=107919275]
-
-[connection signal="body_entered" from="detect" to="." method="_on_detect_body_entered"]

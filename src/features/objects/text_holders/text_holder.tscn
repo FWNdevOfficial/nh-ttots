@@ -13,6 +13,7 @@ offset_bottom = 20.0
 
 [node name="detect" type="Area2D" parent="." unique_id=1971994440]
 unique_name_in_owner = true
+scale = Vector2(1.3675654, 1.0094244)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="detect" unique_id=107919275]
 

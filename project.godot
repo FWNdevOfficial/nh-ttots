@@ -17,10 +17,12 @@ config/icon="res://icon.svg"
 
 [autoload]
 
+Localmanager="*uid://7iogkopvjqks"
+CharacterManager="*uid://d1p7cw7yvfahl"
+PartyManager="*uid://b8bkf4dxfm6t4"
 Camera="*res://src/features/camera/camera.tscn"
 Menu="*uid://cd7eefh5q22k"
 TextBox="*res://src/ui/text_box/text_box.tscn"
-Localmanager="*uid://7iogkopvjqks"
 
 [display]
 

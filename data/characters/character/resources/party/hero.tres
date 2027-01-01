@@ -8,5 +8,6 @@ script = ExtResource("2_d2mma")
 id = "hero"
 display_name = "temp_hero"
 battle_visual = ExtResource("1_dc3j7")
+max_vitality = 100
 strenght = 1
 metadata/_custom_type_script = "uid://mdsybtcmb0e"

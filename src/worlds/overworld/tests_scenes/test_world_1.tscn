@@ -4,8 +4,9 @@
 [ext_resource type="TileSet" uid="uid://c3hd84cmrgxdy" path="res://src/worlds/tiles_set/test_tile_set.tres" id="2_632qb"]
 [ext_resource type="PackedScene" uid="uid://b8ge6vl84qyyp" path="res://src/features/objects/text_holders/text_holder.tscn" id="3_t6yof"]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_t6yof"]
-radius = 65.57
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_i0rfm"]
+radius = 45.72
+height = 123.18
 
 [node name="TestWorld1" type="Node2D" unique_id=1274310156]
 
@@ -25,4 +26,4 @@ y_sort_enabled = true
 [node name="TextHolder" parent="holders" unique_id=990680185 instance=ExtResource("3_t6yof")]
 position = Vector2(-192, -512)
 id = "test_sign_1"
-collision_shape = SubResource("CircleShape2D_t6yof")
+collision_shape = SubResource("CapsuleShape2D_i0rfm")

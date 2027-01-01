@@ -6,9 +6,9 @@
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1787216874]
 offset_left = 940.0
-offset_top = 520.0
+offset_top = 860.0
 offset_right = 980.0
-offset_bottom = 560.0
+offset_bottom = 900.0
 
 [node name="NinePatchRect" type="NinePatchRect" parent="MarginContainer" unique_id=1500539223]
 layout_mode = 2

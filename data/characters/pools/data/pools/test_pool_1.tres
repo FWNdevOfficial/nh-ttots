@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PoolResource" format=3 uid="uid://c1e7qvwsei260"]
+
+[ext_resource type="Script" uid="uid://e6gkp1uyfthf" path="res://data/characters/pools/pool_entry.gd" id="1_a3hl2"]
+[ext_resource type="Script" uid="uid://cwkvqbhhg7e6k" path="res://data/characters/pools/pools_resource.gd" id="1_oh0g7"]
+[ext_resource type="Resource" uid="uid://del20e4kpmb27" path="res://data/characters/character/resources/enemies/test_1.tres" id="2_t3l1n"]
+
+[sub_resource type="Resource" id="Resource_a034g"]
+script = ExtResource("1_a3hl2")
+enemy = ExtResource("2_t3l1n")
+weight = 1.0
+metadata/_custom_type_script = "uid://e6gkp1uyfthf"
+
+[resource]
+script = ExtResource("1_oh0g7")
+id = "test_pool_1"
+enemies = Array[ExtResource("1_a3hl2")]([SubResource("Resource_a034g")])
+metadata/_custom_type_script = "uid://cwkvqbhhg7e6k"

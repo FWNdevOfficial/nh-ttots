@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="PoolEntry" format=3 uid="uid://ca5wff1ccdb1o"]
+
+[ext_resource type="Script" uid="uid://e6gkp1uyfthf" path="res://data/characters/pools/pool_entry.gd" id="1_gdefe"]
+
+[resource]
+script = ExtResource("1_gdefe")
+weight = 1.0
+metadata/_custom_type_script = "uid://e6gkp1uyfthf"

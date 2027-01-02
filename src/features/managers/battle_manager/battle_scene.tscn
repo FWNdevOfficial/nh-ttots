@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://nhoirlcneugf"]
 
+[ext_resource type="Script" uid="uid://laeb65pts31r" path="res://src/features/managers/battle_manager/battle_scene.gd" id="1_imhy2"]
+
 [node name="battle_scene" type="Node2D" unique_id=1505134256]
+script = ExtResource("1_imhy2")
 
 [node name="party_pos" type="Node2D" parent="." unique_id=90988425]
 

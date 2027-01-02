@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="CharacterDefinition" format=3 uid="uid://0wx2qutyhj2l"]
 
-[ext_resource type="Texture2D" uid="uid://mmdnygok74oo" path="res://resources/textures/features/player_map/temp_heroname.png" id="1_dc3j7"]
+[ext_resource type="SpriteFrames" uid="uid://clmcgijtibulp" path="res://data/characters/visual_resources/characters/data/party/hero/hero.tres" id="1_dc3j7"]
 [ext_resource type="Script" uid="uid://mdsybtcmb0e" path="res://data/characters/character/character_definition.gd" id="2_d2mma"]
 
 [resource]

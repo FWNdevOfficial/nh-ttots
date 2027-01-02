@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bw73nsqvpe20a"]
+
+[ext_resource type="Script" uid="uid://biassp305by5s" path="res://src/features/entities/battle/battle_character.gd" id="1_4mi43"]
+[ext_resource type="SpriteFrames" uid="uid://clmcgijtibulp" path="res://data/characters/visual_resources/characters/data/party/hero/hero.tres" id="2_0ffa3"]
+
+[node name="BattleCharacter" type="Node2D" unique_id=353601038]
+script = ExtResource("1_4mi43")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=785684001]
+unique_name_in_owner = true
+sprite_frames = ExtResource("2_0ffa3")
+animation = &"idle"

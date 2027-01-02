@@ -4,7 +4,7 @@ class_name CharacterDefinition
 @export_category("Character")
 @export var id : String
 @export var display_name : String
-@export var battle_visual : Texture2D
+@export var battle_visual : SpriteFrames
 @export_category("Stats")
 @export_range(1, 9999999, 1) var max_vitality : int
 @export_range(1 , 999, 1) var strength : int

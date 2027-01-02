@@ -16,7 +16,7 @@ func draw_enemies(pool: PoolResource) -> Array[CharacterInstance]:
 
 	var number := draw_number(pool)
 	for i in number:
-		var entry := pool.enemies[i]
+		var entry := pool.enemies[rng.rand_weighted(weights)]
 		var instance := CharacterInstance.new(entry.enemy)
 		instance.level = rng.randi_range(entry.min_level, entry.max_level)
 		selected.append(instance)

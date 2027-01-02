@@ -6,5 +6,5 @@ class_name BattleCharacter
 
 #{animations}-------------------------------------------------------------------
 
-func play_animation(id : String) -> void:
+func play_animation() -> void:
 	pass

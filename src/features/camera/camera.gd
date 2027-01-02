@@ -1,6 +1,6 @@
 extends Camera2D
 
-#{Declartions}------------------------------------------------------------------
+
 @export var follow_sharpness: float = 10.0
 
 var _player: Node2D

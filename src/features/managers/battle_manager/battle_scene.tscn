@@ -8,39 +8,41 @@ script = ExtResource("1_imhy2")
 [node name="party_pos" type="Node2D" parent="." unique_id=90988425]
 
 [node name="party_pos_1" type="Marker2D" parent="party_pos" unique_id=1915179810]
-position = Vector2(-272, -160.00002)
+position = Vector2(-512, -288)
 scale = Vector2(10, 10)
 
 [node name="party_pos_2" type="Marker2D" parent="party_pos" unique_id=52886438]
-position = Vector2(-336, -64)
+position = Vector2(-576.00006, -96)
 scale = Vector2(10, 10)
 
 [node name="party_pos_3" type="Marker2D" parent="party_pos" unique_id=759219684]
-position = Vector2(-400.00003, 32)
+position = Vector2(-640, 96)
 scale = Vector2(10, 10)
 
 [node name="party_pos_4" type="Marker2D" parent="party_pos" unique_id=175574380]
-position = Vector2(-464, 128.00002)
+position = Vector2(-704, 288)
 scale = Vector2(10, 10)
 
 [node name="enemy_pos" type="Node2D" parent="." unique_id=655856361]
 
 [node name="enemy_pos_1" type="Marker2D" parent="enemy_pos" unique_id=1646505735]
-position = Vector2(416, -160)
+position = Vector2(560, -248)
 scale = Vector2(10, 10)
 
 [node name="enemy_pos_2" type="Marker2D" parent="enemy_pos" unique_id=926248334]
-position = Vector2(144, -216)
+position = Vector2(152.00002, -272)
 scale = Vector2(10, 10)
 
 [node name="enemy_pos_3" type="Marker2D" parent="enemy_pos" unique_id=1701358625]
-position = Vector2(408, 112.00001)
+position = Vector2(608.00006, 240.00003)
 scale = Vector2(10, 10)
 
 [node name="enemy_pos_4" type="Marker2D" parent="enemy_pos" unique_id=1269614519]
-position = Vector2(128, 168)
+position = Vector2(120, 240)
 scale = Vector2(10, 10)
 
 [node name="enemy_pos_5" type="Marker2D" parent="enemy_pos" unique_id=1449511676]
-position = Vector2(224, -7.9999695)
+position = Vector2(375.99997, -8)
 scale = Vector2(10, 10)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1717259499]

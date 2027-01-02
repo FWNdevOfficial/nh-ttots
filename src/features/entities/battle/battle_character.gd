@@ -3,7 +3,8 @@ class_name BattleCharacter
 #{Declarations}-----------------------------------------------------------------
 @onready var sprite : AnimatedSprite2D = %Sprite
 
-#{Spawning}---------------------------------------------------------------------
-
 
 #{animations}-------------------------------------------------------------------
+
+func play_animation(id : String) -> void:
+	pass

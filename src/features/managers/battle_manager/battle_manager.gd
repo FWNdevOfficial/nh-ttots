@@ -11,13 +11,14 @@ var loop : int = 0
 
 #{preparation}------------------------------------------------------------------
 
-func append_battle(pool : PoolResource) -> void:
+func append_battle(pool : PoolResource, battle_scene : BattleScene) -> void:
 	order.clear()
 	turn = 0
 	party = PartyManager.party.duplicate()
 	enemies = enemy_pooling.draw_enemies(pool)
 	set_turn_order()
 	loop = order.size()
+	battle_scene.setup_visual(party, enemies)
 	battle()
 	
 func set_turn_order() -> void:

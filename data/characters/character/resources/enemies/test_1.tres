@@ -1,11 +1,13 @@
 [gd_resource type="Resource" script_class="CharacterDefinition" format=3 uid="uid://del20e4kpmb27"]
 
 [ext_resource type="Script" uid="uid://mdsybtcmb0e" path="res://data/characters/character/character_definition.gd" id="1_bi05f"]
+[ext_resource type="SpriteFrames" uid="uid://clmcgijtibulp" path="res://data/characters/visual_resources/characters/data/party/hero/hero.tres" id="2_herov"]
 
 [resource]
 script = ExtResource("1_bi05f")
 id = "test_1_enemy"
 display_name = "enemy"
+battle_visual = ExtResource("2_herov")
 max_vitality = 35
 strength = 2
 speed = 2

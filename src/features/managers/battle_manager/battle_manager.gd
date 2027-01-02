@@ -12,6 +12,7 @@ var loop : int = 0
 #{preparation}------------------------------------------------------------------
 
 func append_battle(pool : PoolResource, battle_scene : BattleScene) -> void:
+	Menu.can_open_menu = false
 	order.clear()
 	turn = 0
 	party = PartyManager.party.duplicate()

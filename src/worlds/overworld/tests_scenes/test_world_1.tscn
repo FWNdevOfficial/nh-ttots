@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://esn1gktxbd3m" path="res://src/features/player_map/player.tscn" id="1_yjfny"]
 [ext_resource type="TileSet" uid="uid://c3hd84cmrgxdy" path="res://src/worlds/tiles_set/test_tile_set.tres" id="2_632qb"]
 [ext_resource type="PackedScene" uid="uid://b8ge6vl84qyyp" path="res://src/features/objects/text_holders/text_holder.tscn" id="3_t6yof"]
+[ext_resource type="PackedScene" uid="uid://dpscli0wvmbsu" path="res://src/features/objects/enemy_map/enemy_map.tscn" id="3_wlxqy"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_i0rfm"]
 radius = 45.72
@@ -20,6 +21,8 @@ tile_set = ExtResource("2_632qb")
 y_sort_enabled = true
 
 [node name="Player" parent="entities" unique_id=104891573 instance=ExtResource("1_yjfny")]
+
+[node name="EnemyMap" parent="entities" unique_id=1826715366 instance=ExtResource("3_wlxqy")]
 
 [node name="holders" type="Node2D" parent="." unique_id=1165969182]
 

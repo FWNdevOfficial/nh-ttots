@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dpscli0wvmbsu"]
+
+[ext_resource type="Script" uid="uid://bas2bhus08af7" path="res://src/features/objects/enemy_map/enemy_map.gd" id="1_dn3p0"]
+
+[node name="EnemyMap" type="CharacterBody2D" unique_id=983823387]
+script = ExtResource("1_dn3p0")

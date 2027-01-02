@@ -20,7 +20,7 @@ func _ready() -> void:
 	play_idle()
 
 #{setup}------------------------------------------------------------------------
-# À appeler après add_child().
+
 func setup(character_instance: CharacterInstance) -> void:
 	character = character_instance
 	_current_action = &""
@@ -37,9 +37,7 @@ func play_idle() -> void:
 		sprite.play(IDLE)
 
 
-# Joue une animation une seule fois, puis revient à "idle" (sauf "death").
-# action_finished est toujours émis après un appel accepté ou impossible à jouer,
-# pour qu'un "await action_finished" ne bloque pas le combat.
+
 func play_action(animation_name: StringName) -> void:
 	if _is_dead or _current_action == DEATH:
 		action_finished.emit.call_deferred(animation_name)
@@ -51,12 +49,12 @@ func play_action(animation_name: StringName) -> void:
 		action_finished.emit.call_deferred(animation_name)
 		return
 
-	# Une action interrompue est considérée comme terminée.
+
 	if _current_action != &"":
 		action_finished.emit.call_deferred(_current_action)
 
 	_current_action = animation_name
-	sprite.stop() # repart de la première image
+	sprite.stop() 
 	sprite.play(animation_name)
 
 
